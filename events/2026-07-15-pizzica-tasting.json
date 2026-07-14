@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "eventId": "2026-07-15-pizzica-tasting",
+    "eventName": "迴香 × 山名酒造 PIZZICA 動物風味品飲筆記",
+    "eventDate": "2026-07-15",
+    "venue": "迴香",
+    "intro": "同一杯酒，沒有標準答案；每一種感受都值得被看見。"
+  },
+  "sessions": [
+    {
+      "id": "session-1",
+      "name": "第一場",
+      "time": "18:00–20:00",
+      "sakeIds": ["pizzica-origin", "pizzica-guifei-oolong", "pizzica-lishan-black-tea", "pizzica-adagio"]
+    },
+    {
+      "id": "session-2",
+      "name": "第二場",
+      "time": "20:00–23:00",
+      "sakeIds": ["pizzica-origin", "pizzica-guifei-oolong", "pizzica-lishan-black-tea", "pizzica-adagio", "okutanba-natural-sparkling", "okutanba-junmai-ginjo"]
+    }
+  ],
+  "sakes": [
+    {
+      "id": "pizzica-origin",
+      "name": "PIZZICA ORIGIN",
+      "shortName": "ORIGIN",
+      "subtitle": "瓶內二次發酵氣泡酒",
+      "image": "./assets/bottles/pizzica-origin.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "8%",
+      "volume": "330ml",
+      "intro": "白葡萄與德拉瓦葡萄般的甜香，搭配如葡萄柚般的酸度與清爽氣泡。"
+    },
+    {
+      "id": "pizzica-guifei-oolong",
+      "name": "PIZZICA 台灣高山貴妃烏龍茶",
+      "shortName": "貴妃烏龍",
+      "subtitle": "台灣烏龍茶 × PIZZICA",
+      "image": "./assets/bottles/pizzica-guifei-oolong.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "8%",
+      "volume": "330ml",
+      "intro": "華麗茶香與葡萄皮般的微苦感交織，呈現高雅而細緻的風味。"
+    },
+    {
+      "id": "pizzica-lishan-black-tea",
+      "name": "方圓一脈 × PIZZICA",
+      "shortName": "梨山高山紅茶",
+      "subtitle": "梨山高山紅茶 × PIZZICA",
+      "image": "./assets/bottles/pizzica-lishan-black-tea.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "8%",
+      "volume": "330ml",
+      "intro": "梨山紅茶的蜜甜感與細緻花香，在輕盈微氣泡中舒展。"
+    },
+    {
+      "id": "pizzica-adagio",
+      "name": "吉若茶 × PIZZICA adagio",
+      "shortName": "ADAGIO",
+      "subtitle": "2013 熟成貴妃烏龍茶",
+      "image": "./assets/bottles/pizzica-adagio.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "8%",
+      "volume": "330ml",
+      "intro": "十餘年熟成茶香與綿密微氣泡，勾勒出深度、厚度與悠長層次。"
+    },
+    {
+      "id": "okutanba-natural-sparkling",
+      "name": "奧丹波 木桶生酛 Natural Sparkling",
+      "shortName": "木桶生酛氣泡",
+      "subtitle": "有機 JAS 認證天然氣泡酒",
+      "image": "./assets/bottles/okutanba-natural-sparkling.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "10%",
+      "volume": "720ml",
+      "intro": "柔和天然氣泡伴隨淡雅甜味，緩緩轉為乾淨俐落的尾韻。"
+    },
+    {
+      "id": "okutanba-junmai-ginjo",
+      "name": "奧丹波 純米吟釀 生原酒",
+      "shortName": "純米吟釀生原酒",
+      "subtitle": "五百萬石・扁平精米",
+      "image": "./assets/bottles/okutanba-junmai-ginjo.png",
+      "brewery": "山名酒造",
+      "region": "兵庫縣",
+      "abv": "16%",
+      "volume": "720ml",
+      "intro": "和梨般清甜香氣，口感柔順細緻，旨味溫和、收尾俐落。"
+    }
+  ],
+  "options": {
+    "aroma": ["果香", "葡萄香", "柑橘香", "米香", "花香", "茶香", "蜜香", "草本香", "乳酸香", "熟成香"],
+    "mouthfeel": ["清爽", "圓潤", "柔順", "醇厚", "微氣泡", "氣泡明顯"],
+    "taste": ["甜味", "酸味", "苦味", "旨味", "澀味"]
+  },
+  "animals": [
+    {"id":"tiger","name":"老虎","nameJa":"トラ","emoji":"🐯"},
+    {"id":"lion","name":"獅子","nameJa":"ライオン","emoji":"🦁"},
+    {"id":"fox","name":"狐狸","nameJa":"キツネ","emoji":"🦊"},
+    {"id":"otter","name":"水獺","nameJa":"カワウソ","emoji":"🦦"},
+    {"id":"rabbit","name":"兔子","nameJa":"ウサギ","emoji":"🐰"},
+    {"id":"cat","name":"貓咪","nameJa":"ネコ","emoji":"🐱"},
+    {"id":"dog","name":"柴犬","nameJa":"柴犬","emoji":"🐕"},
+    {"id":"bear","name":"棕熊","nameJa":"クマ","emoji":"🐻"},
+    {"id":"panda","name":"熊貓","nameJa":"パンダ","emoji":"🐼"},
+    {"id":"koala","name":"無尾熊","nameJa":"コアラ","emoji":"🐨"},
+    {"id":"owl","name":"貓頭鷹","nameJa":"フクロウ","emoji":"🦉"},
+    {"id":"eagle","name":"老鷹","nameJa":"ワシ","emoji":"🦅"},
+    {"id":"penguin","name":"企鵝","nameJa":"ペンギン","emoji":"🐧"},
+    {"id":"dolphin","name":"海豚","nameJa":"イルカ","emoji":"🐬"},
+    {"id":"whale","name":"鯨魚","nameJa":"クジラ","emoji":"🐋"},
+    {"id":"seal","name":"海豹","nameJa":"アザラシ","emoji":"🦭"},
+    {"id":"deer","name":"小鹿","nameJa":"シカ","emoji":"🦌"},
+    {"id":"elephant","name":"大象","nameJa":"ゾウ","emoji":"🐘"},
+    {"id":"giraffe","name":"長頸鹿","nameJa":"キリン","emoji":"🦒"},
+    {"id":"zebra","name":"斑馬","nameJa":"シマウマ","emoji":"🦓"},
+    {"id":"monkey","name":"猴子","nameJa":"サル","emoji":"🐵"},
+    {"id":"gorilla","name":"大猩猩","nameJa":"ゴリラ","emoji":"🦍"},
+    {"id":"sloth","name":"樹懶","nameJa":"ナマケモノ","emoji":"🦥"},
+    {"id":"hedgehog","name":"刺蝟","nameJa":"ハリネズミ","emoji":"🦔"},
+    {"id":"raccoon","name":"浣熊","nameJa":"アライグマ","emoji":"🦝"},
+    {"id":"squirrel","name":"松鼠","nameJa":"リス","emoji":"🐿️"},
+    {"id":"hippo","name":"河馬","nameJa":"カバ","emoji":"🦛"},
+    {"id":"rhino","name":"犀牛","nameJa":"サイ","emoji":"🦏"},
+    {"id":"kangaroo","name":"袋鼠","nameJa":"カンガルー","emoji":"🦘"},
+    {"id":"camel","name":"駱駝","nameJa":"ラクダ","emoji":"🐫"},
+    {"id":"llama","name":"羊駝","nameJa":"アルパカ","emoji":"🦙"},
+    {"id":"goat","name":"山羊","nameJa":"ヤギ","emoji":"🐐"},
+    {"id":"horse","name":"駿馬","nameJa":"ウマ","emoji":"🐴"},
+    {"id":"boar","name":"山豬","nameJa":"イノシシ","emoji":"🐗"},
+    {"id":"frog","name":"青蛙","nameJa":"カエル","emoji":"🐸"},
+    {"id":"turtle","name":"海龜","nameJa":"カメ","emoji":"🐢"}
+  ]
+}
