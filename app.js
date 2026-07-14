@@ -322,7 +322,7 @@
     }
     var error = state.error ? '<div class="error-message" role="alert">' + escapeHtml(state.error) + '</div>' : '';
     var content = '<section class="step-header"><div class="progress-row"><div class="progress-track"><div class="progress-fill" style="width:' + (((state.sakeIndex + 1) / sakes.length) * 100) + '%"></div></div><span class="progress-label">' + (state.sakeIndex + 1) + ' / ' + sakes.length + '</span></div></section>' +
-      '<section class="sake-hero"><div class="bottle-frame"><img src="' + escapeHtml(sake.image) + '" alt="' + escapeHtml(sake.name) + ' 酒瓶" /></div><div><h1 class="sake-name">' + escapeHtml(sake.name) + '</h1><p class="sake-subtitle">' + escapeHtml(sake.subtitle) + '</p><p class="sake-facts">' + escapeHtml(sake.region) + '・' + escapeHtml(sake.brewery) + '<br>' + escapeHtml(sake.abv) + '・' + escapeHtml(sake.volume) + '</p><p class="sake-intro">' + escapeHtml(sake.intro) + '</p></div></section>' +
+      '<section class="sake-hero"><div class="bottle-frame"><img src="' + escapeHtml(sake.image) + '" alt="' + escapeHtml(sake.name) + ' 酒瓶" /></div><div class="sake-copy"><h1 class="sake-name">' + escapeHtml(sake.name) + '</h1><p class="sake-subtitle">' + escapeHtml(sake.subtitle) + '</p><p class="sake-facts">' + escapeHtml(sake.region) + '・' + escapeHtml(sake.brewery) + '<br>' + escapeHtml(sake.abv) + '・' + escapeHtml(sake.volume) + '</p><p class="sake-intro">' + escapeHtml(sake.intro) + '</p></div></section>' +
       '<form id="tasting-form">' +
       renderOptionSection("aroma", "香氣", "♨", state.event.options.aroma) +
       renderOptionSection("mouthfeel", "口感", "≋", state.event.options.mouthfeel) +
